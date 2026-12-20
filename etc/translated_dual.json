@@ -1613,7 +1613,7 @@
   },
   "common.item": {
     "japanese": "持ち物",
-    "chinese": "物品"
+    "chinese": "持有物"
   },
   "common.friend": {
     "japanese": "フレンド",
@@ -2021,7 +2021,7 @@
   },
   "common.menu.button_type.Item": {
     "japanese": "持ち物",
-    "chinese": "物品"
+    "chinese": "持有物"
   },
   "common.menu.button_type.Setting": {
     "japanese": "設定",
@@ -4577,7 +4577,7 @@
   },
   "produce.hif.star.get": {
     "japanese": "スター性獲得",
-    "chinese": "星耀值获得"
+    "chinese": "获得星耀值"
   },
   "produce.select.specify": {
     "japanese": "{0}枚選択してください",
@@ -4761,7 +4761,7 @@
   },
   "produce.card.rarity.legend": {
     "japanese": "レジェンド",
-    "chinese": "Legend"
+    "chinese": "传奇"
   },
   "produce.drink.sort.number": {
     "japanese": "通常",
@@ -6673,7 +6673,7 @@
   },
   "home.mission_pass": {
     "japanese": "パス",
-    "chinese": "通行证"
+    "chinese": "通票"
   },
   "home.event": {
     "japanese": "イベント",
@@ -6693,7 +6693,7 @@
   },
   "home.character_change_sheet.title": {
     "japanese": "ホームアイドル設定",
-    "chinese": "设置主页偶像"
+    "chinese": "主页偶像设置"
   },
   "home.character_change_sheet.change": {
     "japanese": "変更",
@@ -6937,7 +6937,7 @@
   },
   "card.support_card.list.support_bonus": {
     "japanese": "サポートボーナス",
-    "chinese": "支援卡奖励"
+    "chinese": "支援卡加成"
   },
   "home.gasha.continuous_share.obtained": {
     "japanese": "獲得した",
@@ -7877,7 +7877,7 @@
   },
   "card.sort.tour_event_coin_bonus": {
     "japanese": "イベントボーナス",
-    "chinese": "活动奖励"
+    "chinese": "活动加成"
   },
   "home.gasha.draw_button.balloon.discount.first_only": {
     "japanese": "初回割引",
@@ -7997,7 +7997,7 @@
   },
   "card.sort.research_event_consumption_item_bonus": {
     "japanese": "イベントボーナス",
-    "chinese": "活动奖励"
+    "chinese": "活动加成"
   },
   "home.gasha.box_info.number": {
     "japanese": "BOX{0}回目",
@@ -8829,7 +8829,7 @@
   },
   "home.gasha.point_detail_overlay.execute_toast": {
     "japanese": "交換しました",
-    "chinese": "已完成兑换"
+    "chinese": "已兑换"
   },
   "produce_prepare.produce_character_unit.costume_change_sheet.radiobutton.right": {
     "japanese": "Pアイドルの演出を優先する",
@@ -9489,7 +9489,7 @@
   },
   "card.sort.story_event_point_bonus": {
     "japanese": "イベントボーナス",
-    "chinese": "活动奖励"
+    "chinese": "活动加成"
   },
   "produce_prepare.effect_confirm_overlay.playing_produce_resource": {
     "japanese": "プロデュース中獲得",
@@ -9945,11 +9945,11 @@
   },
   "producer.level.exclude_name": {
     "japanese": "スキルカード除去",
-    "chinese": "除去技能卡"
+    "chinese": "移除技能卡"
   },
   "producer.level.exclude_description": {
     "japanese": "スキルカードの除去可能回数が{0}回増加します",
-    "chinese": "技能卡的除去可能次数增加{0}次"
+    "chinese": "技能卡的可移除次数增加{0}次"
   },
   "producer.level.support_card_event_produce_card_upgrade_name": {
     "japanese": "サポートイベントスキルカード強化",
@@ -10445,7 +10445,7 @@
   },
   "card.idol_card.preview.attention": {
     "japanese": "True Endボーナスは現在の状況が反映されます",
-    "chinese": "True End奖励将反映当前状况"
+    "chinese": "True End加成将反映当前状况"
   },
   "card.idol_card.preview.attention_live": {
     "japanese": "3DライブはTrue End達成でみることができます",
@@ -11873,7 +11873,7 @@
   },
   "item.button.idol_card_piece": {
     "japanese": "ピース",
-    "chinese": "角色碎片"
+    "chinese": "碎片"
   },
   "pvp.rate.battle.confirm.description": {
     "japanese": "挑戦権を消費しパフォーマンス対決に挑戦します。",
@@ -12221,7 +12221,7 @@
   },
   "pvp.rate.no_organized_confirm_sheet.description": {
     "japanese": "メモリーが編成されていないステージがあり\nます。本当にコンテストに挑戦しますか？",
-    "chinese": "有未编成回忆的舞台。\n确定要调整竞技场吗？"
+    "chinese": "有未编成回忆的舞台。\n确定要挑战竞技场吗？"
   },
   "story_event.bonus_another.title": {
     "japanese": "ボーナス対象アイドル",
@@ -12285,7 +12285,7 @@
   },
   "story_event.event_bonus": {
     "japanese": "イベントボーナス",
-    "chinese": "活动奖励"
+    "chinese": "活动加成"
   },
   "contest.result.user_name.rival": {
     "japanese": "対戦相手",
@@ -12665,7 +12665,7 @@
   },
   "card.support_card.enhance_overlay.label.support_bonus": {
     "japanese": "サポートボーナス",
-    "chinese": "支援卡奖励"
+    "chinese": "支援卡加成"
   },
   "card.support_card.enhance_confirm_sheet.message": {
     "japanese": "素材を消費して指定Lvまで強化を行いますか？",
@@ -12917,7 +12917,7 @@
   },
   "memory.detail.produce_review.button": {
     "japanese": "プロデュース振り返り",
-    "chinese": "培育回忆"
+    "chinese": "培育回顾"
   },
   "memory.detail.produce_review.disabled.protected": {
     "japanese": "このメモリーは保護されています",
@@ -13153,7 +13153,7 @@
   },
   "memory.filter.produce_effect.producepointaddition": {
     "japanese": "Pポイント獲得",
-    "chinese": "P点数获得"
+    "chinese": "获得P点数"
   },
   "memory.filter.inherited": {
     "japanese": "合成済みメモリー",
@@ -13173,7 +13173,7 @@
   },
   "item.tab.button.piece": {
     "japanese": "ピース",
-    "chinese": "角色碎片"
+    "chinese": "碎片"
   },
   "pvp.rate.unit_template_edit.auto_select_sheet.toast.execute": {
     "japanese": "ユニットを編成しました",
@@ -13581,7 +13581,7 @@
   },
   "support_card.filter.produce_event.producepointaddition": {
     "japanese": "Pポイント獲得",
-    "chinese": "P点数获得"
+    "chinese": "获得P点数"
   },
   "festival.top.title": {
     "japanese": "フェスTOP",
@@ -14105,7 +14105,7 @@
   },
   "story_event.reward": {
     "japanese": "累計イベントPt報酬",
-    "chinese": "累计活动Pt报酬"
+    "chinese": "累计活动Pt奖励"
   },
   "story_event.unit_story.unlock_item.prefix_label": {
     "japanese": "解放券まで",
@@ -14193,7 +14193,7 @@
   },
   "shop.exchage.tab.piece": {
     "japanese": "ピース",
-    "chinese": "角色碎片"
+    "chinese": "碎片"
   },
   "story_event.box_gasha.reset_result.sheet.title": {
     "japanese": "イベントガシャ確認",
@@ -14373,7 +14373,7 @@
   },
   "item.top.title": {
     "japanese": "持ち物",
-    "chinese": "物品"
+    "chinese": "持有物"
   },
   "item.top.list.empty": {
     "japanese": "このカテゴリの持ち物を所持していません",
@@ -15589,7 +15589,7 @@
   },
   "achievement.master_detail.tab.master": {
     "japanese": "マスター",
-    "chinese": "Master"
+    "chinese": "大师"
   },
   "shop.age_registration_sheet.age_limit": {
     "japanese": "年齢別購入限度額",
@@ -16637,7 +16637,7 @@
   },
   "achievement.true_end_bonus": {
     "japanese": "True Endボーナス",
-    "chinese": "True End奖励"
+    "chinese": "True End加成"
   },
   "story.support_card_unlock_sheet.description": {
     "japanese": "{0}を使用して、コミュを解放しますか？",
@@ -19653,7 +19653,7 @@
   },
   "guild.donation.title": {
     "japanese": "リクエスト",
-    "chinese": "需求"
+    "chinese": "募集"
   },
   "setting.preference.photography.random_item.description": {
     "japanese": "撮影アイテム設定をランダムにする場合の確認メッセージを表示します。",
@@ -21693,7 +21693,7 @@
   },
   "guild.top.request.can_request": {
     "japanese": "リクエスト",
-    "chinese": "需求"
+    "chinese": "募集"
   },
   "guild.top.request.now_requesting": {
     "japanese": "リクエスト中",
@@ -22117,7 +22117,7 @@
   },
   "costume.produce_setting_sheet.title": {
     "japanese": "衣装選択",
-    "chinese": "选择服装"
+    "chinese": "服装选择"
   },
   "costume.produce_setting_sheet.tab.unit": {
     "japanese": "ユニットアイドル",
@@ -23181,7 +23181,7 @@
   },
   "competition.battle_confirm.label.support_bonus": {
     "japanese": "サポートボーナス",
-    "chinese": "支援卡奖励"
+    "chinese": "支援卡加成"
   },
   "competition.history.title": {
     "japanese": "対戦履歴",
@@ -23197,7 +23197,7 @@
   },
   "high_score_event.reward.total": {
     "japanese": "ハイスコア達成報酬",
-    "chinese": "高分达成报酬"
+    "chinese": "高分达成奖励"
   },
   "competition.auto_unit_confirm_sheet.description.single": {
     "japanese": "現在選択中の編成枠に自動でメモリーを編成します。",
@@ -24229,7 +24229,7 @@
   },
   "competition.rehearsal_battle_confirm.label.support_bonus": {
     "japanese": "サポートボーナス",
-    "chinese": "支援卡奖励"
+    "chinese": "支援卡加成"
   },
   "tower.ranking.list.cell.highest_rank.unit": {
     "japanese": "位",
@@ -24553,7 +24553,7 @@
   },
   "high_score_event.event_info.caution_plan": {
     "japanese": "※一部のプランのアイドルでプレイする場合、出現するスキルカード、Pアイテム、Pドリンクは通常プロデュースと同様になります\n※プロデュース「Hatsuboshi IDOL FESTIVAL」の「選抜試験」では、イベントPアイテムおよびPアイテムは出現しません",
-    "chinese": "在游玩部分方案的偶像时，出现的技能卡、P道具、P饮料与通常培育时相同。\n※在培育「Hatsuboshi IDOL FESTIVAL」的「选拔考试」中，不会出现活动P道具与常规P道具。"
+    "chinese": "※在游玩部分方案的偶像时，出现的技能卡、P道具、P饮料与通常培育时相同\n※在培育「Hatsuboshi IDOL FESTIVAL」的「选拔考试」中，不会出现活动P道具与常规P道具"
   },
   "competition.history.label.rehearsal": {
     "japanese": "リハーサル",
@@ -24765,7 +24765,7 @@
   },
   "login_bonus.selectable.receive_overlay.title": {
     "japanese": "報酬獲得",
-    "chinese": "获得报酬"
+    "chinese": "获得奖励"
   },
   "login_bonus.selectable.info_overlay.title": {
     "japanese": "報酬詳細",
@@ -25473,7 +25473,7 @@
   },
   "high_score_event.event_info.caution_exam_effect": {
     "japanese": "※一部のプランのアイドルでプレイする場合、出現するスキルカード、Pアイテム、Pドリンクは通常プロデュースと同様になります\n※プロデュース「Hatsuboshi IDOL FESTIVAL」の「選抜試験」では、イベントPアイテムおよびPアイテムは出現しません",
-    "chinese": "在游玩部分方案的偶像时，出现的技能卡、P道具、P饮料与通常培育时相同。\n※在培育「Hatsuboshi IDOL FESTIVAL」的「选拔考试」中，不会出现活动P道具与常规P道具。"
+    "chinese": "※在游玩部分方案的偶像时，出现的技能卡、P道具、P饮料与通常培育时相同\n※在培育「Hatsuboshi IDOL FESTIVAL」的「选拔考试」中，不会出现活动P道具与常规P道具"
   },
   "high_score_event.event_info.label.selected_exam_effect": {
     "japanese": "選択中の効果",
@@ -25561,7 +25561,7 @@
   },
   "competition.unit_edit.support_card_bonus_sheet.sub_title": {
     "japanese": "サポートボーナス",
-    "chinese": "支援卡奖励"
+    "chinese": "支援卡加成"
   },
   "research_event.contain_rare_ability_confirm.button": {
     "japanese": "再抽選する",
@@ -25621,7 +25621,7 @@
   },
   "research_event.bonus_character_sheet.title": {
     "japanese": "イベントボーナス",
-    "chinese": "活动奖励"
+    "chinese": "活动加成"
   },
   "research_event.bonus_character_sheet.label.produce_idol": {
     "japanese": "プロデュースアイドル",
@@ -25633,7 +25633,7 @@
   },
   "research_event.point_reward_screen.title.total_point_reward": {
     "japanese": "累計イベントPt報酬",
-    "chinese": "累计活动Pt报酬"
+    "chinese": "累计活动Pt奖励"
   },
   "research_event.point_reward_screen.label.total_point": {
     "japanese": "累計イベントPt",
@@ -26601,7 +26601,7 @@
   },
   "tour.point_progress.progress.label": {
     "japanese": "累計イベントPt報酬",
-    "chinese": "累计活动Pt报酬"
+    "chinese": "累计活动Pt奖励"
   },
   "angya.top.term": {
     "japanese": "{0} ~ {1}",
@@ -27425,7 +27425,7 @@
   },
   "trail_event.reward.get.title": {
     "japanese": "報酬獲得",
-    "chinese": "获得报酬"
+    "chinese": "获得奖励"
   },
   "produce_growth_panel.progress_value_text": {
     "japanese": "{0} / {1}",
@@ -27909,7 +27909,7 @@
   },
   "tour.reward.tab.total_point_list.header": {
     "japanese": "累計イベントPt報酬",
-    "chinese": "累计活动Pt报酬"
+    "chinese": "累计活动Pt奖励"
   },
   "angya.no_organized_confirm_sheet.execute": {
     "japanese": "挑戦する",
@@ -28481,7 +28481,7 @@
   },
   "tour.top.button.event_bonus": {
     "japanese": "イベントボーナス",
-    "chinese": "活动奖励"
+    "chinese": "活动加成"
   },
   "tour.top.user_status.point_complete_label": {
     "japanese": "すべての報酬を獲得しました",
