@@ -8629,7 +8629,7 @@
   },
   "produce_prepare.template_copy.description": {
     "japanese": "コピーしますか？",
-    "chinese": "是否要复制？"
+    "chinese": "确定要复制吗？"
   },
   "home.gasha.continuos.total_draw_count.prefix": {
     "japanese": "(合計",
@@ -10685,7 +10685,7 @@
   },
   "memory.inherit.select_produce_card.description": {
     "japanese": "選択したコンテスト用スキルカードを、合成に使用したメモリーが持つコンテスト用スキルカードの中からランダムに選ばれたカードと入れ替えます。",
-    "chinese": "将选择的竞技场技能卡，与用于合成的回忆所拥有的随机一个竞技场技能卡进行更换。"
+    "chinese": "从用于合成的回忆所持有的竞技场技能卡中随机选出1张，将所选的竞技场技能卡更换为这张卡。"
   },
   "memory.result_grade.e": {
     "japanese": "E",
@@ -13365,7 +13365,7 @@
   },
   "memory.inherit.get_memory.warning": {
     "japanese": "※合成前を選択した場合でも、{0}と合成に使用したメモリーは無くなります\n※合成後を選択した場合、メモリーは合成済みとなり、以降合成先メモリーとして選択することはできなくなります",
-    "chinese": "※即使选择了合成前，{0}和用于合成的记忆也会消失。\n※如果选择了合成后，记忆将被标记为已合成，此后无法再作为合成目标记忆进行选择。"
+    "chinese": "※即使选择「合成前」，{0}和用于合成的回忆也会消失。\n※如果选择「合成后」，该回忆将被标记为已合成，此后无法再选为合成目标回忆。"
   },
   "memory.inherit.confirm.description": {
     "japanese": "{0}を消費してメモリーの合成を\n行います。よろしいですか？",
@@ -13377,7 +13377,7 @@
   },
   "memory.inherit.confirm.sheet.warning": {
     "japanese": "※合成に使用したメモリーは無くなります\n※合成後のスキルカード内容で確定した場合、そのメモリーは合成済みとなり、合成先メモリーとして選択することはできなくなります\n※この操作は元には戻せません",
-    "chinese": "※用于合成的回忆将消失\n当确定了合成后的技能卡内容后，该回忆将被标记为已合成，无法再作为合成前回忆被选择\n※此操作将不可逆"
+    "chinese": "※用于合成的回忆将会消失\n※如果确认采用合成后的技能卡配置，该回忆将被标记为已合成，此后无法再选为合成目标回忆\n※此操作不可撤销"
   },
   "memory.inherit.consume.description": {
     "japanese": "合成に使用するメモリー",
@@ -13877,7 +13877,7 @@
   },
   "pvp.rate.unit_template_overwrite_confirm_sheet.copy.description": {
     "japanese": "選択中の編成をコピーしますか？",
-    "chinese": "是否要复制选择中的编成？"
+    "chinese": "确定要复制当前选择的编成吗？"
   },
   "pvp.rate.unit_template_overwrite_confirm_sheet.load.description": {
     "japanese": "選択中の編成を呼び出しますか？",
@@ -23097,7 +23097,7 @@
   },
   "competition.unit_copy.source": {
     "japanese": "コピー元",
-    "chinese": "复制目标"
+    "chinese": "复制来源"
   },
   "others.top.button.privacy_policy": {
     "japanese": "プライバシーポリシー",
@@ -23661,7 +23661,7 @@
   },
   "competition.unit_stage_overwrite_sheet.description": {
     "japanese": "「{0}」を\n「{1}」にコピーしますか？\n※コピー先の現在の編成データは失われます",
-    "chinese": "是否将「{0}」编成为「{1}」？\n※粘贴目标当前的编成数据将会丢失"
+    "chinese": "确定要将「{0}」复制到「{1}」吗？\n※粘贴目标当前的编成数据将会丢失"
   },
   "competition.play_skip_confirm_sheet.title": {
     "japanese": "スキップ確認",
@@ -29401,7 +29401,7 @@
   },
   "refine.progress_sheet.idol_title": {
     "japanese": "挑戦中のアイドル",
-    "chinese": "挑战中の偶像"
+    "chinese": "挑战中的偶像"
   },
   "refine.progress_sheet.execute_button": {
     "japanese": "再開する",
@@ -29478,5 +29478,349 @@
   "exam.fusion.effect_detail.title": {
     "japanese": "詳細",
     "chinese": "详情"
+  },
+  "home.gasha.draw_button.item": {
+    "japanese": "チケット",
+    "chinese": "票据"
+  },
+  "mission.mission_list.max_point_text.event": {
+    "japanese": "獲得できるウィークリーPtが最大に達しました",
+    "chinese": "可获得的每周任务Pt已达到上限"
+  },
+  "produce.card.move_position.deckall": {
+    "japanese": "ほかの編成枠",
+    "chinese": "其他的编成栏"
+  },
+  "produce.lesson.force_end": {
+    "japanese": "{0}終了",
+    "chinese": "结束{0}"
+  },
+  "produce.move.select.title.with_position": {
+    "japanese": "{0}へ移動",
+    "chinese": "移动至{0}"
+  },
+  "story.reward_info.label": {
+    "japanese": "コミュ再生で報酬獲得",
+    "chinese": "播放交流可获得奖励"
+  },
+  "produce.common.description.ellipsis_dots": {
+    "japanese": "...",
+    "chinese": "..."
+  },
+  "time.day": {
+    "japanese": "{0}日",
+    "chinese": "{0}天"
+  },
+  "common.plan_coin": {
+    "japanese": "プラン",
+    "chinese": "方案"
+  },
+  "produce.lesson.card_warning_turn_end": {
+    "japanese": "ターンを終了します。よろしいですか？",
+    "chinese": "将结束回合。确定吗？"
+  },
+  "produce.lesson.card_warning_exam_end": {
+    "japanese": "{0}の効果により{1}が終了します。よろしいですか？",
+    "chinese": "由于{0}的效果，{1}将结束。确定吗？"
+  },
+  "produce.lesson.trigger.per_turn": {
+    "japanese": "ターン内{0}",
+    "chinese": "回合内{0}"
+  },
+  "produce.lesson.force_end.sheet.description": {
+    "japanese": "{0}の効果により{1}が終了します",
+    "chinese": "由于{0}的效果，{1}将结束"
+  },
+  "produce.lesson.force_end.sheet.description.empty_name": {
+    "japanese": "効果",
+    "chinese": "效果"
+  },
+  "produce.lesson.lesson.title": {
+    "japanese": "レッスン",
+    "chinese": "训练"
+  },
+  "produce.lesson.audition.title": {
+    "japanese": "試験・ステージ",
+    "chinese": "考试・舞台"
+  },
+  "produce_prepare.easy_mode.start_selection_memory_sheet.title": {
+    "japanese": "プロデュース開始確認",
+    "chinese": "开始培育确认"
+  },
+  "produce.lesson.overlay_band.playable_value_add": {
+    "japanese": "もう一枚使用できます",
+    "chinese": "还可以再使用1张技能卡"
+  },
+  "refine.prepare.deck_copy_template.copy_complete_message": {
+    "japanese": "コピーしました",
+    "chinese": "已复制"
+  },
+  "memory.inherit.select_produce_card.description.random": {
+    "japanese": "選択したコンテスト用スキルカードを、合成に使用したメモリーが持つコンテスト用スキルカードの中からランダムに選ばれたカードと入れ替えます。",
+    "chinese": "从用于合成的回忆所持有的竞技场技能卡中随机选出1张，将所选的竞技场技能卡更换为这张卡。"
+  },
+  "memory.inherit.change_disable": {
+    "japanese": "入れ替え不可",
+    "chinese": "不可更换"
+  },
+  "produce.lesson.overlay_band.force_turn_end": {
+    "japanese": "ターンが終了します",
+    "chinese": "回合即将结束"
+  },
+  "setting.refine.confirm.setup_reroll_confirm": {
+    "japanese": "セットアップリフレッシュ確認",
+    "chinese": "设置刷新确认"
+  },
+  "produce.lesson.force_end.text": {
+    "japanese": "終了",
+    "chinese": "结束"
+  },
+  "setting.refine.confirm.setup_reroll_confirm.description": {
+    "japanese": "セットアップでリフレッシュするときに確認メッセージを表示します。",
+    "chinese": "设置阶段刷新时会显示确认信息。"
+  },
+  "produce.lesson.log.detail.force_end": {
+    "japanese": "強制終了",
+    "chinese": "强制结束"
+  },
+  "home.gasha.probability_detail_overlay.tab.guaranteed": {
+    "japanese": "SSR保証",
+    "chinese": "必得SSR"
+  },
+  "produce.lesson.log.detail.force_turn_end": {
+    "japanese": "ターンを強制終了",
+    "chinese": "强制结束回合"
+  },
+  "setting.top.tab.refine": {
+    "japanese": "TOPS",
+    "chinese": "TOPS"
+  },
+  "home.pvp.above_text.producer_ranking": {
+    "japanese": "Pランキング\nあと{0}",
+    "chinese": "P排行榜\n还剩{0}"
+  },
+  "produce_prepare.easy_mode.start_produce_sheet.comment_3": {
+    "japanese": "※獲得メモリーはステージタブの情報が無いものになります",
+    "chinese": "※获得的回忆将不包含「舞台」标签页的信息"
+  },
+  "home.item_conversion.sheet.title": {
+    "japanese": "プランコイン変換",
+    "chinese": "方案硬币变换"
+  },
+  "produce_prepare.easy_mode.setting_sheet.produce_message": {
+    "japanese": "次回プレイする{0}にアシストモードを適用してプロデュースを開始できます",
+    "chinese": "下次游玩{0}时，可以启用辅助模式并开始培育"
+  },
+  "home.item_conversion.sheet.description": {
+    "japanese": "{0}を{1}に変換しました。",
+    "chinese": "已将{0}变换为{1}。"
+  },
+  "home.item_conversion.sheet.to_gift": {
+    "japanese": "\n所持上限を超えた{0}はプレゼントに送られました。",
+    "chinese": "\n超出持有上限的{0}已发送到礼物中。"
+  },
+  "setting.produce.hif_easy_mode_confirm.description": {
+    "japanese": "この項目をONにすると『Hatsuboshi IDOL FESTIVAL』プロデュースで条件をみたした場合、アシストモードを適用するためのメッセージが表示されます",
+    "chinese": "开启此项后，在『Hatsuboshi IDOL FESTIVAL』培育中满足条件时，会显示启用辅助模式的消息。"
+  },
+  "produce_prepare.easy_mode_label": {
+    "japanese": "アシストモード",
+    "chinese": "辅助模式"
+  },
+  "produce_prepare.easy_mode.setting_sheet.produce_difficulty_message": {
+    "japanese": "次回プレイする{0}の難易度：{1}にアシストモードを適用してプロデュースを開始できます",
+    "chinese": "下次游玩{0}的难度：{1}时，可以启用辅助模式并开始培育"
+  },
+  "selection_memory.filter.easy_mode": {
+    "japanese": "アシストモード",
+    "chinese": "辅助模式"
+  },
+  "produce_prepare.easy_mode.start_selection_memory_sheet.message": {
+    "japanese": "設定でアシストモードがONになっていますが、現在選択中の選抜試験メモリーはアシストモードで獲得したものではありません。\nこのまま本戦を開始するとアシストモードではなく通常の本戦プロデュースが開始されますが、開始してよろしいですか？",
+    "chinese": "已在设置中开启辅助模式，但当前选择的选拔考试回忆并非通过辅助模式获得。\n若继续，将以普通模式进行正赛培育。仍要开始正赛吗？"
+  },
+  "produce_prepare.easy_mode.start_selection_memory_sheet.comment": {
+    "japanese": "※本戦をアシストモードでプレイするためには、アシストモードの選抜試験で獲得した選抜試験メモリーを選択する必要があります",
+    "chinese": "※如需以辅助模式进行正赛，请选择在辅助模式下通过选拔考试获得的回忆"
+  },
+  "produce_prepare.easy_mode.start_selection_memory_sheet.button": {
+    "japanese": "開始する",
+    "chinese": "开始"
+  },
+  "memory.inherit.disable_inherited.refine.toast": {
+    "japanese": "TOPSに編成中のメモリーは合成できません",
+    "chinese": "正在TOPS中编成的回忆无法合成"
+  },
+  "memory.inherit.select_after_card.description": {
+    "japanese": "{0}を消費してメモリーの合成を行います。よろしいですか？\n※合成後に獲得するメモリーを選択する確認画面へ遷移します",
+    "chinese": "消耗{0}进行回忆合成。确定吗？\n※接下来将在确认界面选择合成后获得的回忆"
+  },
+  "memory.inherit.select_after_card.title": {
+    "japanese": "メモリー合成",
+    "chinese": "回忆合成"
+  },
+  "setting.refine.confirm.setup_exit_confirm": {
+    "japanese": "セットアップ終了確認",
+    "chinese": "设置结束确认"
+  },
+  "memory.inherit.select_after_card.warning": {
+    "japanese": "※合成に使用したメモリーは無くなります",
+    "chinese": "※用于合成的回忆将会消失"
+  },
+  "memory.inherit.confirm.unselected_card.toast": {
+    "japanese": "未選択のスキルカードです",
+    "chinese": "尚未选择此技能卡"
+  },
+  "setting.refine.confirm.card_sub_deck_change_confirm.description": {
+    "japanese": "TOPSでスキルカード入れ替えするときに確認メッセージを表示します。",
+    "chinese": "TOPS中技能卡更换时会显示确认信息"
+  },
+  "setting.refine.confirm.reroll_confirm.description": {
+    "japanese": "TOPSで再抽選するときに確認メッセージを表示します。",
+    "chinese": "TOPS中再抽选时会显示确认信息"
+  },
+  "setting.preference.other.producer_ranking.title": {
+    "japanese": "Pランキング",
+    "chinese": "P排行榜"
+  },
+  "memory.inherit.confirm.sheet.warning.random": {
+    "japanese": "※合成に使用したメモリーは無くなります\n※合成後のスキルカード内容で確定した場合、そのメモリーは合成済みとなり、合成先メモリーとして選択することはできなくなります\n※この操作は元には戻せません",
+    "chinese": "※用于合成的回忆将会消失\n※如果确认采用合成后的技能卡配置，该回忆将被标记为已合成，此后无法再选为合成目标回忆\n※此操作不可撤销"
+  },
+  "selection_memory.filter.easy_mode.on": {
+    "japanese": "アシストモードメモリーを表示",
+    "chinese": "显示辅助模式回忆"
+  },
+  "selection_memory.filter.easy_mode.off": {
+    "japanese": "アシストモードメモリー以外を表示",
+    "chinese": "显示非辅助模式回忆"
+  },
+  "setting.refine.confirm.card_sub_deck_change_confirm": {
+    "japanese": "スキルカード入れ替え確認",
+    "chinese": "技能卡更换确认"
+  },
+  "setting.refine.confirm.reroll_confirm": {
+    "japanese": "再抽選確認",
+    "chinese": "再抽选确认"
+  },
+  "story_event.box_gasha.reset_description.coin_gasha.EmptyAll": {
+    "japanese": "報酬をすべて獲得すると自動でコインガシャのラインナップが\n更新されます。",
+    "chinese": "获得所有奖励后，\n硬币扭蛋的内容将自动更新。"
+  },
+  "story_event.box_gasha.reset_description.coin_gasha.EmptyFeature": {
+    "japanese": "ピックアップ報酬をすべて獲得すると自動でコインガシャの\nラインナップが更新されます。",
+    "chinese": "获得所有PICK UP奖励后，\n硬币扭蛋的内容将自动更新。"
+  },
+  "story_event.box_gasha.reset_description.coin_gasha.Optional": {
+    "japanese": "報酬リセットを実行することでいつでもコインガシャのラインナップ\nの更新が可能です。※実行すると即時更新されます",
+    "chinese": "通过重置奖励，可以随时更新硬币扭蛋的列表。\n※执行后立即更新"
+  },
+  "setting.produce.nia_easy_mode_confirm.description": {
+    "japanese": "この項目をONにすると『NEXT IDOL AUDITION』プロデュースの難易度：プロで条件をみたした場合、アシストモードを適用するためのメッセージが表示されます",
+    "chinese": "开启此项后，在『NEXT IDOL AUDITION』的Pro难度培育中满足条件时，会显示启用辅助模式的消息。"
+  },
+  "setting.produce.nia_easy_mode.title": {
+    "japanese": "【N.I.A】アシストモード",
+    "chinese": "【N.I.A】辅助模式"
+  },
+  "setting.produce.hif_easy_mode.title": {
+    "japanese": "【H.I.F】アシストモード",
+    "chinese": "【H.I.F】辅助模式"
+  },
+  "setting.produce.nia_easy_mode_setting.description": {
+    "japanese": "この項目をONにすると『NEXT IDOL AUDITION』プロデュースの難易度：プロに挑戦するときにアシストモードになります",
+    "chinese": "开启此项后，挑战『NEXT IDOL AUDITION』的难度：Pro时将启用辅助模式。"
+  },
+  "setting.produce.hif_easy_mode_setting.description": {
+    "japanese": "この項目をONにすると『Hatsuboshi IDOL FESTIVAL』プロデュースの『選抜試験』に挑戦するときにアシストモードになります",
+    "chinese": "开启此项后，挑战『Hatsuboshi IDOL FESTIVAL』的『选拔考试』时将启用辅助模式。"
+  },
+  "setting.refine.confirm": {
+    "japanese": "【TOPS】確認メッセージの表示",
+    "chinese": "显示【TOPS】确认消息"
+  },
+  "setting.refine.confirm.card_sub_deck_change_skip_confirm": {
+    "japanese": "スキップ確認",
+    "chinese": "跳过确认"
+  },
+  "setting.refine.confirm.card_sub_deck_change_skip_confirm.description": {
+    "japanese": "TOPSでスキルカード入れ替えをスキップするときに確認メッセージを表示します。",
+    "chinese": "TOPS中跳过技能卡更换时会显示确认信息"
+  },
+  "refine.prepare.deck_template_list.label.selected": {
+    "japanese": "選択中",
+    "chinese": "已选择"
+  },
+  "setting.refine.confirm.setup_exit_confirm.description": {
+    "japanese": "セットアップを終了するときに確認メッセージを表示します。",
+    "chinese": "结束设置阶段时会显示确认信息。"
+  },
+  "setting.preference.other.producer_ranking.home_noti.label": {
+    "japanese": "終了前通知を表示する",
+    "chinese": "显示结束前通知"
+  },
+  "setting.preference.other.producer_ranking.home_noti.description": {
+    "japanese": "この項目をONにすると、Pランキングのシーズン終了が近づいた時に、「ホーム」画面下部の「コンテスト」ボタンに終了までの日数を表示します。",
+    "chinese": "开启此项后，临近P排行榜赛季结束时，主页下方的「竞技场」按钮上会显示剩余天数。"
+  },
+  "producer_ranking.home_noti_sheet.title": {
+    "japanese": "Pランキング終了前通知",
+    "chinese": "P排行榜结束前通知"
+  },
+  "producer_ranking.home_noti_sheet.description": {
+    "japanese": "プロデューサーランキングのシーズン終了が近づくと、\n「ホーム」画面下部の「コンテスト」ボタンに、\n終了までの日数が表示されます。",
+    "chinese": "临近制作人排行榜赛季结束时，\n主页下方的「竞技场」按钮上\n将显示距离赛季结束的剩余天数。"
+  },
+  "producer_ranking.home_noti_sheet.button.radio_on": {
+    "japanese": "Pランキング終了前通知を表示する",
+    "chinese": "显示P排行榜结束前通知"
+  },
+  "producer_ranking.home_noti_sheet.button.radio_off": {
+    "japanese": "Pランキング終了前通知を表示しない",
+    "chinese": "不显示P排行榜结束前通知"
+  },
+  "trail_event.new_square.title": {
+    "japanese": "ミッション達成",
+    "chinese": "任务达成"
+  },
+  "trail_event.new_square.description": {
+    "japanese": "クリア後から報酬追加までに条件を達成したミッション分のすすめる数も、まとめて加算されます。",
+    "chinese": "通关后至追加奖励前完成任务所获得的前进步数，也会一并计入。"
+  },
+  "trail_event.add_reward.animation.title": {
+    "japanese": "報酬追加",
+    "chinese": "追加奖励"
+  },
+  "refine.prepare.deck_template_list.title": {
+    "japanese": "TOPSメモリー編成\n一覧",
+    "chinese": "TOPS回忆编成\n概览"
+  },
+  "refine.prepare.deck_copy_template.title": {
+    "japanese": "サポート編成コピー",
+    "chinese": "复制支援编成"
+  },
+  "refine.prepare.deck_copy_template.description": {
+    "japanese": "コピー先を選んでください",
+    "chinese": "请选择粘贴目标"
+  },
+  "refine.prepare.deck_copy_template.label.copy_source": {
+    "japanese": "コピー元",
+    "chinese": "复制来源"
+  },
+  "refine.prepare.deck_copy_template.label.copy_target": {
+    "japanese": "コピー先",
+    "chinese": "粘贴目标"
+  },
+  "refine.prepare.deck_copy_template.confirm_sheet.description": {
+    "japanese": "コピーしますか？",
+    "chinese": "确定要复制吗？"
+  },
+  "refine.prepare.deck_copy_template.confirm_sheet.title": {
+    "japanese": "サポート編成コピー",
+    "chinese": "复制支援编成"
+  },
+  "refine.retire.description_home": {
+    "japanese": "TOPSをリタイアしますか？\n<color=#u:Negative>※進行中のTOPSのデータは削除されます\n※「TOPSに挑戦しよう」のミッションは達成扱いになりません</color>",
+    "chinese": "确定结束TOPS吗？\n<color=#u:Negative>※正在进行的TOPS数据将被删除\n※任务「挑战TOPS吧」将不计为完成</color>"
   }
 }
